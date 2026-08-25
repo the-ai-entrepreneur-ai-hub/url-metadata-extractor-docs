@@ -1,13 +1,13 @@
 # URL Metadata Extractor Docs
 
-[![Runs](https://img.shields.io/badge/runs-801-blue)](https://apify.com/george.the.developer/url-metadata-extractor)
-[![Users](https://img.shields.io/badge/users-3-green)](https://apify.com/george.the.developer/url-metadata-extractor)
-[![Apify Store](https://img.shields.io/badge/Apify-Store-orange)](https://apify.com/george.the.developer/url-metadata-extractor)
+[![Runs](https://img.shields.io/badge/runs-801-blue)](https://apify.com/george.the.developer/url-metadata-extractor?fpr=bbquoh)
+[![Users](https://img.shields.io/badge/users-3-green)](https://apify.com/george.the.developer/url-metadata-extractor?fpr=bbquoh)
+[![Apify Store](https://img.shields.io/badge/Apify-Store-orange)](https://apify.com/george.the.developer/url-metadata-extractor?fpr=bbquoh)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 
 Consumer documentation and examples for the URL Metadata Extractor actor on Apify. Single-endpoint API. URL in, structured head metadata out. Pay per call.
 
-The actor lives on Apify Store: https://apify.com/george.the.developer/url-metadata-extractor
+The actor lives on Apify Store: https://apify.com/george.the.developer/url-metadata-extractor?fpr=bbquoh
 
 This repo contains documentation, request/response shape, and integration examples in curl, Node, and Python. The actor source itself is not in this repo.
 
